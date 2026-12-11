@@ -96,7 +96,6 @@ ID    MISSION              SCOPE                                        STATUS
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ritakode&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFA682&icon_color=EDEDE8&text_color=A8A8A3" />
-<img height="165" src="https://streak-stats.demolab.com?user=ritakode&hide_border=true&background=0D0D0D&ring=FFA682&fire=FFA682&currStreakLabel=FFA682&currStreakNum=EDEDE8&sideNums=EDEDE8&sideLabels=A8A8A3&dates=6E6E6A&stroke=2A2A28" />
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ritakode&bg_color=0D0D0D&color=A8A8A3&line=FFA682&point=EDEDE8&area=true&area_color=FFA682&hide_border=true" />
 
