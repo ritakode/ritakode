@@ -91,19 +91,7 @@ ID    MISSION              SCOPE                                        STATUS
 
 ---
 
-## ▚ 04 — SIGNAL
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ritakode&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFA682&icon_color=EDEDE8&text_color=A8A8A3" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ritakode&bg_color=0D0D0D&color=A8A8A3&line=FFA682&point=EDEDE8&area=true&area_color=FFA682&hide_border=true" />
-
-</div>
-
----
-
-## ▚ 05 — CURRENT QUEST
+## ▚ 04 — CURRENT QUEST
 
 ```text
 [■■■■■■■■■■■■■■■■■■■■]  LVL 01  valider la formation Admin Systèmes & Réseaux
@@ -115,7 +103,7 @@ ID    MISSION              SCOPE                                        STATUS
 
 ---
 
-## ▚ 06 — CONNECT
+## ▚ 05 — CONNECT
 
 <div align="center">
 
