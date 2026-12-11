@@ -117,9 +117,6 @@ ID    MISSION              SCOPE                                        STATUS
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=ritakode&label=SIGNAL+RECEIVED&style=flat-square&color=0D0D0D&labelColor=0D0D0D" />
-
-<br/><br/>
 
 <sub><code>CONFIGURE.</code> &nbsp; <code>TROUBLESHOOT.</code> &nbsp; <code>DOCUMENT.</code> &nbsp; <code>EXPLAIN.</code> &nbsp; <code>REPEAT.</code></sub>
 
