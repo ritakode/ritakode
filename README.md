@@ -1,158 +1,139 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0A1E,50:3B1E6E,100:A78BFA&height=220&section=header&text=RITA%20KOHEN&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SYSTEMS%20%E2%80%A2%20NETWORKS%20%E2%80%A2%20SUPPORT%20%E2%80%A2%20DOCUMENTATION&descAlignY=58&descSize=18" />
+<img src="assets/banner-geo.gif" width="100%" alt="Globe qui tourne, pin sur Paris, zoom jusqu'à la vue satellite : RITA IS HERE" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&width=950&lines=%3E+whoami;%E2%9C%93+Systems+%26+Network+Administrator+in+training;%E2%9C%93+Windows+Server+%7C+Active+Directory+%7C+Linux+%7C+Networking;%E2%9C%93+Ex-journalist%3A+I+explain+and+document+clearly;%F0%9F%9A%80+Looking+for+a+6-month+internship+from+May+2027" />
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=30&duration=3200&pause=900&color=EDEDE8&center=true&vCenter=true&width=900&height=60&lines=SYSTEMS+%26+NETWORKS;CONFIGURE.+TROUBLESHOOT.+DOCUMENT.;FROM+NEWSROOMS+TO+SERVER+ROOMS" alt="Typing SVG" />
+
+<sub><code>ADMINISTRATRICE SYSTÈMES & RÉSEAUX EN FORMATION</code> &nbsp;·&nbsp; <code>PARIS</code> &nbsp;·&nbsp; <code>FR / EN / AR / ES</code></sub>
 
 </div>
-
----
-
-## 🧬 WHO AM I?
-
-```text
-┌──(ritakode㉿github)-[~/career]
-└─$ whoami
-
-> Administratrice Systèmes & Réseaux en formation @ DesCodeuses (RNCP niveau 6)
-> Windows Server • Active Directory • Linux • Réseaux • Virtualisation
-> Ex-communication, journalisme & web : je vulgarise et je documente
-> Trilingue FR • EN • AR (+ ES)
-> Goal: un stage de 6 mois dès mai 2027
-```
-
-En reconversion après plusieurs années en communication et en web, je me forme à l'administration systèmes et réseaux.
-Mon atout : **expliquer simplement des sujets techniques** et échanger avec des utilisateurs non techniques, un vrai plus pour le support.
-
-Ce GitHub est mon **carnet de labo** : mes TP, mes configurations et ma documentation.
-
-### ⚡ CURRENT MODE
-
-```text
-[████████████████████] LEARNING
-[████████████████░░░░] BUILDING LABS
-[████████████████░░░░] DOCUMENTING
-[████████████░░░░░░░░] SCRIPTING
-[██████████░░░░░░░░░░] SECURING
-```
-
----
-
-## 🛠️ MY TECH UNIVERSE
-
-### 🖥️ SYSTÈMES & IDENTITÉS
-
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-0078D4?style=flat-square&logo=windows11&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
-
-`Active Directory` · `GPO` · `Droits & groupes` · `IAM` · `Gestion de parc`
-
-### 🌐 RÉSEAUX & SÉCURITÉ
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-
-`TCP/IP` · `Modèle OSI` · `DNS` · `DHCP` · `LAN/WAN` · `WLAN` · `VLAN` · `VPN` · `Pare-feu` · `Analyse de trafic`
-
-`Sensibilisation ISO 27001` · `NIS2` · `RGPD`
-
-### ☁️ CLOUD & VIRTUALISATION
-
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS%20(notions)-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure%20(notions)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-
-`Notions ESXi` · `Clonage & snapshots de VM`
-
-### 💻 SCRIPTING, OUTILS & SUPPORT
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-`PowerShell (bases)` · `Bash` · `CMD` · `SQL` · `Support N1/N2` · `Gestion d'incidents`
-
-### 🎨 WEB & PROJET
-
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
-![Webflow](https://img.shields.io/badge/Webflow-146EF5?style=flat-square&logo=webflow&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-`SEO` · `Cahier des charges` · `Gestion de projets digitaux` · `Pack Office`
-
----
-
-## 🚀 THE MISSION LOG
-
-| Mission | Ce que je construis | Status |
-|---|---|---|
-| 🏢 NovaLogistics | Projet d'infrastructure en équipe de 4 (partie Linux) | 🟢 Active |
-| 🪟 AD Lab | Windows Server, Active Directory, GPO, droits et groupes | 🟢 Active |
-| 🌐 Network Lab | VLAN, DHCP, DNS, routage, analyse avec Wireshark | 🟢 Active |
-| 🖥️ Virtualization Lab | VM sous VirtualBox, VMware et Proxmox | 🟢 Active |
-| 🤖 Scripting Lab | Premiers scripts PowerShell et Bash | 🟡 Growing |
-| 🔐 Security Lab | Pare-feu, VPN, bonnes pratiques ISO 27001 / RGPD | 🟡 Learning |
-| 🌍 [Portfolio](https://ritakode.github.io/rita-kohen-portfolio/) | Mon site personnel, hébergé sur GitHub Pages | 🟢 Live |
-
-> **Rule of this profile:** chaque TP mérite une bonne documentation. 📝
-
----
-
-<div align="center">
-
-## 📡 LIVE GITHUB SIGNAL
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ritakode&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
-<img height="170" src="https://streak-stats.demolab.com?user=ritakode&theme=github-dark-blue&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ritakode&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=FFFFFF&area=true&hide_border=true" />
-
-</div>
-
----
-
-## 🎯 CURRENT QUEST
+## ▚ 01 — WHOAMI
 
 ```text
-LEVEL 01 → Valider ma formation Administratrice Systèmes & Réseaux
-LEVEL 02 → Documenter chaque TP sur ce GitHub
-LEVEL 03 → Progresser en scripting (PowerShell, Bash)
-LEVEL 04 → Décrocher un stage de 6 mois dès mai 2027
-LEVEL 05 → Devenir l'admin qui sait CONFIGURER, DÉPANNER et EXPLIQUER
+$ whoami
+> rita kohen
+> admin systèmes & réseaux en formation
+  @ DesCodeuses (RNCP niv. 6)
+> ex-communication, journalisme & web
+> status: open to internship (6 mois, mai 2027)
 ```
 
-### 🌍 LANGUES
+Avant les serveurs, il y a eu les rédactions : production documentaire, journalisme web, communication événementielle. Puis le web design en freelance.
 
-`Français C2` · `Anglais C2` · `Arabe C2` · `Espagnol B2`
+Aujourd'hui je me forme à **l'administration systèmes et réseaux**, avec un réflexe hérité de mes premiers métiers : **rendre clair ce qui est technique**. Une procédure bien écrite, un utilisateur bien accompagné, une infra bien documentée.
+
+Ce GitHub est mon **carnet de labo** : TP, configurations et documentation.
+
 
 ---
 
-## 🛰️ CONNECT TO THE SYSTEM
+## ▚ 02 — STACK
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<b><code>SYSTÈMES & IDENTITÉS</code></b><br/>
+<img src="https://img.shields.io/badge/Windows%20Server-0D0D0D?style=flat-square&logo=windows&logoColor=white" alt="Windows Server" />
+<img src="https://img.shields.io/badge/Windows%2010%2F11-0D0D0D?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10/11" />
+<img src="https://img.shields.io/badge/Linux-0D0D0D?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/Ubuntu-0D0D0D?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+<img src="https://img.shields.io/badge/Debian-0D0D0D?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
+<br/><sub>Active Directory · GPO · droits & groupes · IAM · gestion de parc</sub><br/><br/>
+<b><code>RÉSEAUX & SÉCURITÉ</code></b><br/>
+<img src="https://img.shields.io/badge/Wireshark-0D0D0D?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+<img src="https://img.shields.io/badge/TCP%2FIP%20%C2%B7%20OSI-0D0D0D?style=flat-square&logo=cisco&logoColor=white" alt="TCP/IP · OSI" />
+<br/><sub>DNS · DHCP · LAN/WAN · WLAN · VLAN · VPN · pare-feu · analyse de trafic · sensibilisation ISO 27001, NIS2, RGPD</sub><br/><br/>
+</td>
+<td width="50%" valign="top">
+<b><code>CLOUD & VIRTUALISATION</code></b><br/>
+<img src="https://img.shields.io/badge/VirtualBox-0D0D0D?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+<img src="https://img.shields.io/badge/VMware-0D0D0D?style=flat-square&logo=vmware&logoColor=white" alt="VMware" />
+<img src="https://img.shields.io/badge/Proxmox-0D0D0D?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox" />
+<img src="https://img.shields.io/badge/AWS%20%28notions%29-0D0D0D?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS (notions)" />
+<img src="https://img.shields.io/badge/Azure%20%28notions%29-0D0D0D?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure (notions)" />
+<br/><sub>notions ESXi · clonage & snapshots de VM</sub><br/><br/>
+<b><code>SCRIPTING & SUPPORT</code></b><br/>
+<img src="https://img.shields.io/badge/PowerShell%20%28bases%29-0D0D0D?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell (bases)" />
+<img src="https://img.shields.io/badge/Bash-0D0D0D?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Git-0D0D0D?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<br/><sub>CMD · SQL · support N1/N2 · gestion d'incidents</sub><br/><br/>
+<b><code>WEB DESIGN</code></b> <sub>— l'autre moitié du cerveau</sub><br/>
+<img src="https://img.shields.io/badge/Figma-0D0D0D?style=flat-square&logo=figma&logoColor=FFA682" alt="Figma" />
+<img src="https://img.shields.io/badge/Webflow-0D0D0D?style=flat-square&logo=webflow&logoColor=FFA682" alt="Webflow" />
+<img src="https://img.shields.io/badge/WordPress-0D0D0D?style=flat-square&logo=wordpress&logoColor=FFA682" alt="WordPress" />
+<img src="https://img.shields.io/badge/Elementor-0D0D0D?style=flat-square&logo=elementor&logoColor=FFA682" alt="Elementor" />
+<br/><sub>SEO · UX · cahiers des charges · gestion de projets digitaux</sub><br/><br/>
+</td>
+</tr>
+</table>
+
+---
+
+## ▚ 03 — MISSION LOG
+
+```text
+ID    MISSION              SCOPE                                        STATUS
+────  ───────────────────  ───────────────────────────────────────────  ────────
+001   NovaLogistics        infra en équipe de 4 · partie Linux          ● active
+002   AD Lab               Windows Server · AD · GPO · droits/groupes   ● active
+003   Network Lab          VLAN · DHCP · DNS · routage · Wireshark      ● active
+004   Virtualization Lab   VirtualBox · VMware · Proxmox                ● active
+005   Scripting Lab        premiers scripts PowerShell & Bash           ◐ growing
+006   Security Lab         pare-feu · VPN · ISO 27001 / RGPD            ◐ learning
+007   Portfolio            site perso · GitHub Pages                    ● live
+```
+
+> *Rule of this profile : chaque TP mérite une bonne documentation.*
+
+---
+
+## ▚ 04 — SIGNAL
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-@ritakode-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ritakode)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rita%20Kohen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rita-kohen-a69691195)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-A78BFA?style=for-the-badge&logo=githubpages&logoColor=white)](https://ritakode.github.io/rita-kohen-portfolio/)
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:rita-kohen@hotmail.fr)
-![Paris](https://img.shields.io/badge/📍%20Paris-3B1E6E?style=for-the-badge)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ritakode&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFA682&icon_color=EDEDE8&text_color=A8A8A3" />
+<img height="165" src="https://streak-stats.demolab.com?user=ritakode&hide_border=true&background=0D0D0D&ring=FFA682&fire=FFA682&currStreakLabel=FFA682&currStreakNum=EDEDE8&sideNums=EDEDE8&sideLabels=A8A8A3&dates=6E6E6A&stroke=2A2A28" />
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ritakode&label=PROFILE+VIEWS&style=for-the-badge&color=A78BFA" />
-
-<br/><br/>
-
-### ⚡ `CONFIGURE.` &nbsp; `TROUBLESHOOT.` &nbsp; `DOCUMENT.` &nbsp; `EXPLAIN.` &nbsp; `REPEAT.`
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ritakode&bg_color=0D0D0D&color=A8A8A3&line=FFA682&point=EDEDE8&area=true&area_color=FFA682&hide_border=true" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:3B1E6E,100:0F0A1E&height=120&section=footer" />
+---
+
+## ▚ 05 — CURRENT QUEST
+
+```text
+[■■■■■■■■■■■■■■■■■■■■]  LVL 01  valider la formation Admin Systèmes & Réseaux
+[■■■■■■■■■■■■□□□□□□□□]  LVL 02  documenter chaque TP sur ce GitHub
+[■■■■■■■□□□□□□□□□□□□□]  LVL 03  progresser en scripting (PowerShell, Bash)
+[■■■■□□□□□□□□□□□□□□□□]  LVL 04  décrocher un stage de 6 mois dès mai 2027
+[■□□□□□□□□□□□□□□□□□□□]  LVL 05  devenir l'admin qui sait CONFIGURER, DÉPANNER et EXPLIQUER
+```
+
+---
+
+## ▚ 06 — CONNECT
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rita-kohen-a69691195)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D0D0D?style=for-the-badge&logo=githubpages&logoColor=FFA682)](https://ritakode.github.io/rita-kohen-portfolio/)
+[![Email](https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:rita-kohen@hotmail.fr)
+
+<br/>
+
+<sub><code>FR C2</code> · <code>EN C2</code> · <code>AR C2</code> · <code>ES B2</code></sub>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ritakode&label=SIGNAL+RECEIVED&style=flat-square&color=0D0D0D&labelColor=0D0D0D" />
+
+<br/><br/>
+
+<sub><code>CONFIGURE.</code> &nbsp; <code>TROUBLESHOOT.</code> &nbsp; <code>DOCUMENT.</code> &nbsp; <code>EXPLAIN.</code> &nbsp; <code>REPEAT.</code></sub>
+
+</div>
